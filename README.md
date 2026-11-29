@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.0.4` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-11-28` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.4.elf) |
+| **ps5upload** | `v13.0.5` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-11-29` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.5.elf) |
 | **pldmgr** | `v0.6.4` | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-11-28` | [Source](https://github.com/itsPLK/pldmgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.4.elf) |
 | **zftpd** | `v1.7.1` | Zero-copy FTP/HTTP Server | `2026-11-27` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.7.1.elf) |
 | **kraken-mount** | `v0.4.2` | Mounts PS5 game dumps from PKG, folders, and compressed images. | `2026-11-27` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.4.2.elf) |
