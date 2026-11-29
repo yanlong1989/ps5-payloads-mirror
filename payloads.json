@@ -804,5 +804,40 @@
       "digest": "sha256:4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
       "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin"
     }
+  },
+  {
+    "name": "ps5-disk-space-analyzer",
+    "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+    "description": "Storage usage by folder, game and file; delete, move, export report",
+    "category": "Files & Saves",
+    "asset_pattern": "^disk-space-analyzer-[^/]+\\.elf$"
+  },
+  {
+    "name": "PrefBar",
+    "source": "https://github.com/X1NONs/PrefBar/releases",
+    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+    "category": "Monitoring & Debugging",
+    "asset_pattern": "^prefbar[^/]*\\.elf$"
+  },
+  {
+    "name": "orbit-play-ps5",
+    "source": "https://github.com/saawant12/orbit-play-ps5/releases",
+    "description": "Remote Play helper for jailbroken PS5s (requires PC app)",
+    "category": "Networking & Servers",
+    "asset_pattern": "^orbit-play-[^/]+-ps5\\.elf$"
+  },
+  {
+    "name": "ps5-smbd",
+    "source": "https://github.com/Marice/ps5-smbd/releases",
+    "description": "SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5",
+    "category": "Networking & Servers",
+    "asset_pattern": "^ps5-smbd\\.elf$"
+  },
+  {
+    "name": "ps5-homeassistant",
+    "source": "https://github.com/Marice/ps5-homeassistant/releases",
+    "description": "Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls",
+    "category": "Monitoring & Debugging",
+    "asset_pattern": "^ps5-homeassistant\\.elf$"
   }
 ]

@@ -77,6 +77,11 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 | **Lapy-JB-Daemon** | `v1.2` | Standalone homebrew jailbreak daemon for PS5. Mimics etaHEN's jailbreak-on-demand API. | `2026-06-01` | [Source](https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf) |
 | **BackPork** | `0.1` | Lets you sideload system libraries into PS5 games | `2026-04-30` | [Source](https://github.com/BestPig/BackPork/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/BackPork_0.1.elf) |
 | **etaHEN** | `2.5B` | AIO HEN payload | `2025-12-25` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin) |
+| **ps5-disk-space-analyzer** | `pending` | Storage usage by folder, game and file; delete, move, export report | `pending` | [Source](https://github.com/igorwojda/ps5-disk-space-analyzer/releases) | Pending first sync |
+| **PrefBar** | `pending` | On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory | `pending` | [Source](https://github.com/X1NONs/PrefBar/releases) | Pending first sync |
+| **orbit-play-ps5** | `pending` | Remote Play helper for jailbroken PS5s (requires PC app) | `pending` | [Source](https://github.com/saawant12/orbit-play-ps5/releases) | Pending first sync |
+| **ps5-smbd** | `pending` | SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5 | `pending` | [Source](https://github.com/Marice/ps5-smbd/releases) | Pending first sync |
+| **ps5-homeassistant** | `pending` | Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls | `pending` | [Source](https://github.com/Marice/ps5-homeassistant/releases) | Pending first sync |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions
