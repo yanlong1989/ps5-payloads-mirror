@@ -22,6 +22,29 @@
     }
   },
   {
+    "name": "ps5-disk-space-analyzer",
+    "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+    "description": "Storage usage by folder, game and file; delete, move, export report",
+    "category": "Files & Saves",
+    "asset_pattern": "^disk-space-analyzer-[^/]+\\.elf$",
+    "filename": "ps5-disk-space-analyzer_v1.0.2.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.2.elf",
+    "version": "v1.0.2",
+    "last_update": "2026-11-29",
+    "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.2/disk-space-analyzer-v1.0.2.elf",
+    "checksum": "9f3afc1cb84db42695fbc2e93b6340e598666763672a5233b9b06a74c5eb4118",
+    "payload_size": 9203408,
+    "source_asset": {
+      "release_id": 462215049,
+      "id": 807750715,
+      "name": "disk-space-analyzer-v1.0.2.elf",
+      "size": 9203408,
+      "updated_at": "2026-11-29T08:59:23Z",
+      "digest": "sha256:9f3afc1cb84db42695fbc2e93b6340e598666763672a5233b9b06a74c5eb4118",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.2/disk-space-analyzer-v1.0.2.elf"
+    }
+  },
+  {
     "name": "pldmgr",
     "filename": "pldmgr_v0.6.4.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.4.elf",
@@ -135,6 +158,29 @@
     }
   },
   {
+    "name": "PrefBar",
+    "source": "https://github.com/X1NONs/PrefBar/releases",
+    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+    "category": "Monitoring & Debugging",
+    "asset_pattern": "^prefbar[^/]*\\.elf$",
+    "filename": "PrefBar_v0.3.1.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
+    "version": "v0.3.1",
+    "last_update": "2026-11-24",
+    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+    "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+    "payload_size": 1099552,
+    "source_asset": {
+      "release_id": 456918389,
+      "id": 787632201,
+      "name": "Prefbar_V0.3.1.elf",
+      "size": 1099552,
+      "updated_at": "2026-11-24T15:00:24Z",
+      "digest": "sha256:b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf"
+    }
+  },
+  {
     "name": "WebKit-Autoloader-Installer",
     "filename": "WebKit-Autoloader-Installer_v0.8.4.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.8.4.elf",
@@ -244,6 +290,29 @@
       "updated_at": "2026-11-15T00:18:45Z",
       "digest": "sha256:06897d7fb166c37329e6ac6c8904225abba03e847a5f705bf2c93963b1402794",
       "url": "https://github.com/heni0xyz/PS5Save/releases/download/v3/backup.elf"
+    }
+  },
+  {
+    "name": "orbit-play-ps5",
+    "source": "https://github.com/saawant12/orbit-play-ps5/releases",
+    "description": "Remote Play helper for jailbroken PS5s (requires PC app)",
+    "category": "Networking & Servers",
+    "asset_pattern": "^orbit-play-[^/]+-ps5\\.elf$",
+    "filename": "orbit-play-ps5_v0.8.1.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/orbit-play-ps5_v0.8.1.elf",
+    "version": "v0.8.1",
+    "last_update": "2026-11-14",
+    "source_direct": "https://github.com/saawant12/orbit-play-ps5/releases/download/v0.8.1/orbit-play-0.8.1-ps5.elf",
+    "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
+    "payload_size": 6454040,
+    "source_asset": {
+      "release_id": 445566685,
+      "id": 748675541,
+      "name": "orbit-play-0.8.1-ps5.elf",
+      "size": 6454040,
+      "updated_at": "2026-11-14T20:24:35Z",
+      "digest": "sha256:80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
+      "url": "https://github.com/saawant12/orbit-play-ps5/releases/download/v0.8.1/orbit-play-0.8.1-ps5.elf"
     }
   },
   {
@@ -361,6 +430,29 @@
     }
   },
   {
+    "name": "ps5-smbd",
+    "source": "https://github.com/Marice/ps5-smbd/releases",
+    "description": "SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5",
+    "category": "Networking & Servers",
+    "asset_pattern": "^ps5-smbd\\.elf$",
+    "filename": "ps5-smbd_v0.3.0.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-smbd_v0.3.0.elf",
+    "version": "v0.3.0",
+    "last_update": "2026-10-31",
+    "source_direct": "https://github.com/Marice/ps5-smbd/releases/download/v0.3.0/ps5-smbd.elf",
+    "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
+    "payload_size": 777240,
+    "source_asset": {
+      "release_id": 430145952,
+      "id": 696308848,
+      "name": "ps5-smbd.elf",
+      "size": 777240,
+      "updated_at": "2026-10-31T19:42:12Z",
+      "digest": "sha256:577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
+      "url": "https://github.com/Marice/ps5-smbd/releases/download/v0.3.0/ps5-smbd.elf"
+    }
+  },
+  {
     "name": "WelcomeHubActivator",
     "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
     "description": "A PS5 ELF payload that enables the Welcome Hub.",
@@ -381,6 +473,29 @@
       "updated_at": "2026-10-23T20:08:02Z",
       "digest": "sha256:f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
       "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf"
+    }
+  },
+  {
+    "name": "ps5-homeassistant",
+    "source": "https://github.com/Marice/ps5-homeassistant/releases",
+    "description": "Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls",
+    "category": "Monitoring & Debugging",
+    "asset_pattern": "^ps5-homeassistant\\.elf$",
+    "filename": "ps5-homeassistant_v0.3.0.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-homeassistant_v0.3.0.elf",
+    "version": "v0.3.0",
+    "last_update": "2026-10-23",
+    "source_direct": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf",
+    "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
+    "payload_size": 1089344,
+    "source_asset": {
+      "release_id": 421687367,
+      "id": 668709059,
+      "name": "ps5-homeassistant.elf",
+      "size": 1089344,
+      "updated_at": "2026-10-23T10:00:14Z",
+      "digest": "sha256:4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
+      "url": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf"
     }
   },
   {
@@ -804,40 +919,5 @@
       "digest": "sha256:4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
       "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin"
     }
-  },
-  {
-    "name": "ps5-disk-space-analyzer",
-    "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-    "description": "Storage usage by folder, game and file; delete, move, export report",
-    "category": "Files & Saves",
-    "asset_pattern": "^disk-space-analyzer-[^/]+\\.elf$"
-  },
-  {
-    "name": "PrefBar",
-    "source": "https://github.com/X1NONs/PrefBar/releases",
-    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-    "category": "Monitoring & Debugging",
-    "asset_pattern": "^prefbar[^/]*\\.elf$"
-  },
-  {
-    "name": "orbit-play-ps5",
-    "source": "https://github.com/saawant12/orbit-play-ps5/releases",
-    "description": "Remote Play helper for jailbroken PS5s (requires PC app)",
-    "category": "Networking & Servers",
-    "asset_pattern": "^orbit-play-[^/]+-ps5\\.elf$"
-  },
-  {
-    "name": "ps5-smbd",
-    "source": "https://github.com/Marice/ps5-smbd/releases",
-    "description": "SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5",
-    "category": "Networking & Servers",
-    "asset_pattern": "^ps5-smbd\\.elf$"
-  },
-  {
-    "name": "ps5-homeassistant",
-    "source": "https://github.com/Marice/ps5-homeassistant/releases",
-    "description": "Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls",
-    "category": "Monitoring & Debugging",
-    "asset_pattern": "^ps5-homeassistant\\.elf$"
   }
 ]
