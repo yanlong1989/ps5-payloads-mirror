@@ -22,6 +22,28 @@
     }
   },
   {
+    "name": "pldmgr",
+    "filename": "pldmgr_v0.6.5.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.5.elf",
+    "source": "https://github.com/itsPLK/pldmgr/releases",
+    "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+    "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+    "last_update": "2026-11-30",
+    "version": "v0.6.5",
+    "category": "Utilities & Tools",
+    "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
+    "payload_size": 2861528,
+    "source_asset": {
+      "release_id": 463520035,
+      "id": 813130175,
+      "name": "pldmgr_v0.6.5.elf",
+      "size": 2861528,
+      "updated_at": "2026-11-30T14:54:32Z",
+      "digest": "sha256:f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf"
+    }
+  },
+  {
     "name": "ps5-disk-space-analyzer",
     "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
     "description": "Storage usage by folder, game and file; delete, move, export report",
@@ -133,28 +155,6 @@
       "updated_at": "2026-11-29T19:50:21Z",
       "digest": "sha256:f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf"
-    }
-  },
-  {
-    "name": "pldmgr",
-    "filename": "pldmgr_v0.6.4.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.4.elf",
-    "source": "https://github.com/itsPLK/pldmgr/releases",
-    "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
-    "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-    "last_update": "2026-11-28",
-    "version": "v0.6.4",
-    "category": "Utilities & Tools",
-    "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
-    "payload_size": 2828760,
-    "source_asset": {
-      "release_id": 461830936,
-      "id": 805862020,
-      "name": "pldmgr_v0.6.4.elf",
-      "size": 2828760,
-      "updated_at": "2026-11-28T20:14:21Z",
-      "digest": "sha256:0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf"
     }
   },
   {
