@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.0.10` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-11-30` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.10.elf) |
+| **ps5upload** | `v13.0.12` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-11-30` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.12.elf) |
 | **ps5-disk-space-analyzer** | `v1.3.1` | Storage usage by folder, game and file; delete, move, export report | `2026-11-29` | [Source](https://github.com/igorwojda/ps5-disk-space-analyzer/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.3.1.elf) |
 | **kraken-mount** | `v0.4.3` | Mounts PS5 game dumps from PKG, folders, and compressed images. | `2026-11-29` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.4.3.elf) |
 | **ps5-dump-forge** | `v0.6.1` | A toolkit for working with PS5 game dumps | `2026-11-29` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.1.elf) |
