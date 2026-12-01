@@ -82,6 +82,8 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 | **Lapy-JB-Daemon** | `v1.2` | Standalone homebrew jailbreak daemon for PS5. Mimics etaHEN's jailbreak-on-demand API. | `2026-06-01` | [Source](https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf) |
 | **BackPork** | `0.1` | Lets you sideload system libraries into PS5 games | `2026-04-30` | [Source](https://github.com/BestPig/BackPork/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/BackPork_0.1.elf) |
 | **etaHEN** | `2.5B` | AIO HEN payload | `2025-12-25` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin) |
+| **kstuff-ng** | `pending` | Next-generation kstuff with FPKG support (FW 1.00-13.60) | `pending` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | Pending first sync |
+| **ps5-web-browser-fullscreen** | `pending` | Make PS5 web browser opens in fullscreen mode | `pending` | [Source](https://github.com/owendswang/ps5-web-browser-fullscreen/releases) | Pending first sync |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions

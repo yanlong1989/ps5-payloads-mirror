@@ -919,5 +919,19 @@
       "digest": "sha256:4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
       "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin"
     }
+  },
+  {
+    "name": "kstuff-ng",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
+    "category": "System & Jailbreak",
+    "asset_pattern": "^kstuff\\.elf$"
+  },
+  {
+    "name": "ps5-web-browser-fullscreen",
+    "source": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases",
+    "description": "Make PS5 web browser opens in fullscreen mode",
+    "category": "Utilities & Tools",
+    "asset_pattern": "^web-browser-fullscreen-[^/]+\\.elf$"
   }
 ]
