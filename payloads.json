@@ -67,6 +67,29 @@
     }
   },
   {
+    "name": "kstuff-ng",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
+    "category": "System & Jailbreak",
+    "asset_pattern": "^kstuff\\.elf$",
+    "filename": "kstuff-ng_v1.00.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.00.elf",
+    "version": "v1.00",
+    "last_update": "2026-11-30",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+    "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+    "payload_size": 1997032,
+    "source_asset": {
+      "release_id": 462838945,
+      "id": 810742104,
+      "name": "kstuff.elf",
+      "size": 1997032,
+      "updated_at": "2026-11-30T02:17:18Z",
+      "digest": "sha256:bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+    }
+  },
+  {
     "name": "kraken-mount",
     "source": "https://github.com/quer3q/kraken-mount/releases",
     "description": "Mounts PS5 game dumps from PKG, folders, and compressed images.",
@@ -381,6 +404,29 @@
       "updated_at": "2026-11-10T21:34:10Z",
       "digest": "sha256:c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "url": "https://github.com/ZiZc3/LiveShell/releases/download/v1.7.0/liveshell.elf"
+    }
+  },
+  {
+    "name": "ps5-web-browser-fullscreen",
+    "source": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases",
+    "description": "Make PS5 web browser opens in fullscreen mode",
+    "category": "Utilities & Tools",
+    "asset_pattern": "^web-browser-fullscreen-[^/]+\\.elf$",
+    "filename": "ps5-web-browser-fullscreen_v0.1b.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-browser-fullscreen_v0.1b.elf",
+    "version": "v0.1b",
+    "last_update": "2026-11-10",
+    "source_direct": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf",
+    "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
+    "payload_size": 463848,
+    "source_asset": {
+      "release_id": 440077082,
+      "id": 743496897,
+      "name": "web-browser-fullscreen-v0.1b.elf",
+      "size": 463848,
+      "updated_at": "2026-11-13T12:01:59Z",
+      "digest": "sha256:520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
+      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf"
     }
   },
   {
@@ -919,19 +965,5 @@
       "digest": "sha256:4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
       "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin"
     }
-  },
-  {
-    "name": "kstuff-ng",
-    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
-    "category": "System & Jailbreak",
-    "asset_pattern": "^kstuff\\.elf$"
-  },
-  {
-    "name": "ps5-web-browser-fullscreen",
-    "source": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases",
-    "description": "Make PS5 web browser opens in fullscreen mode",
-    "category": "Utilities & Tools",
-    "asset_pattern": "^web-browser-fullscreen-[^/]+\\.elf$"
   }
 ]
