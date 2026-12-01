@@ -72,21 +72,21 @@
     "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
     "category": "System & Jailbreak",
     "asset_pattern": "^kstuff\\.elf$",
-    "filename": "kstuff-ng_v1.00.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.00.elf",
-    "version": "v1.00",
+    "filename": "kstuff-ng_v1.01.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.01.elf",
+    "version": "v1.01",
     "last_update": "2026-11-30",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
-    "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
-    "payload_size": 1997032,
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.01/kstuff.elf",
+    "checksum": "44eccc2eb8e7869f5d89bb0092970ba1ef9aa0a66f7d31c46c68ba533b69a44c",
+    "payload_size": 1966248,
     "source_asset": {
-      "release_id": 462838945,
-      "id": 810742104,
+      "release_id": 463875861,
+      "id": 814232532,
       "name": "kstuff.elf",
-      "size": 1997032,
-      "updated_at": "2026-11-30T02:17:18Z",
-      "digest": "sha256:bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+      "size": 1966248,
+      "updated_at": "2026-11-30T20:03:10Z",
+      "digest": "sha256:44eccc2eb8e7869f5d89bb0092970ba1ef9aa0a66f7d31c46c68ba533b69a44c",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.01/kstuff.elf"
     }
   },
   {
