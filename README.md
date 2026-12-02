@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.0.19` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-02` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.19.elf) |
+| **ps5upload** | `v13.0.20` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-02` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.20.elf) |
 | **ps5-disk-space-analyzer** | `v1.5.0` | Storage usage by folder, game and file; delete, move, export report | `2026-12-02` | [Source](https://github.com/igorwojda/ps5-disk-space-analyzer/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.5.0.elf) |
 | **kstuff-ng** | `v1.02` | Next-generation kstuff with FPKG support (FW 1.00-13.60) | `2026-12-02` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.02.elf) |
 | **kraken-mount** | `v0.4.4` | Mounts PS5 game dumps from PKG, folders, and compressed images. | `2026-12-02` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.4.4.elf) |
