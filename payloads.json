@@ -27,21 +27,21 @@
     "description": "Storage usage by folder, game and file; delete, move, export report",
     "category": "Files & Saves",
     "asset_pattern": "^disk-space-analyzer-[^/]+\\.elf$",
-    "filename": "ps5-disk-space-analyzer_v1.6.0.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.0.elf",
-    "version": "v1.6.0",
+    "filename": "ps5-disk-space-analyzer_v1.6.1.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.1.elf",
+    "version": "v1.6.1",
     "last_update": "2026-12-03",
-    "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.0/disk-space-analyzer-v1.6.0.elf",
-    "checksum": "eb478c6c3f0f356ebec5588d1f39219aaa63e5f11f1af3ff2266885daca7d987",
+    "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.1/disk-space-analyzer-v1.6.1.elf",
+    "checksum": "08ca66537d11b4141693eb94cd131f5f3b11df11fd22052126ca51e2a6591865",
     "payload_size": 11662064,
     "source_asset": {
-      "release_id": 467402666,
-      "id": 826127295,
-      "name": "disk-space-analyzer-v1.6.0.elf",
+      "release_id": 467451392,
+      "id": 826298143,
+      "name": "disk-space-analyzer-v1.6.1.elf",
       "size": 11662064,
-      "updated_at": "2026-12-03T07:45:40Z",
-      "digest": "sha256:eb478c6c3f0f356ebec5588d1f39219aaa63e5f11f1af3ff2266885daca7d987",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.0/disk-space-analyzer-v1.6.0.elf"
+      "updated_at": "2026-12-03T08:35:59Z",
+      "digest": "sha256:08ca66537d11b4141693eb94cd131f5f3b11df11fd22052126ca51e2a6591865",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.1/disk-space-analyzer-v1.6.1.elf"
     }
   },
   {
