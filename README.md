@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.1` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-04` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.1.elf) |
+| **ps5upload** | `v13.1.2` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-04` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.2.elf) |
 | **ps5-disk-space-analyzer** | `v1.6.2` | Storage usage by folder, game and file; delete, move, export report | `2026-12-04` | [Source](https://github.com/igorwojda/ps5-disk-space-analyzer/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf) |
 | **garlic-savemgr** | `v2.0.3` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-04` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.3.elf) |
 | **onionHEN** | `v1.0.0-beta2` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-03` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta2.elf) |
