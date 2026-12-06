@@ -1,5 +1,27 @@
 [
   {
+    "name": "ps5upload",
+    "filename": "ps5upload_v13.1.8.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.8.elf",
+    "source": "https://github.com/phantomptr/ps5upload/releases",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf",
+    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+    "last_update": "2026-12-06",
+    "version": "v13.1.8",
+    "category": "Networking & Servers",
+    "checksum": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4",
+    "payload_size": 14480312,
+    "source_asset": {
+      "release_id": 470810959,
+      "id": 839047767,
+      "name": "ps5upload-13.1.8.elf",
+      "size": 14480312,
+      "updated_at": "2026-12-06T01:48:00Z",
+      "digest": "sha256:c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf"
+    }
+  },
+  {
     "name": "pldmgr",
     "filename": "pldmgr_v0.6.6.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.6.elf",
@@ -19,28 +41,6 @@
       "updated_at": "2026-12-05T00:31:06Z",
       "digest": "sha256:43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf"
-    }
-  },
-  {
-    "name": "ps5upload",
-    "filename": "ps5upload_v13.1.7.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.7.elf",
-    "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf",
-    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-05",
-    "version": "v13.1.7",
-    "category": "Networking & Servers",
-    "checksum": "b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de",
-    "payload_size": 14461912,
-    "source_asset": {
-      "release_id": 470616371,
-      "id": 838036713,
-      "name": "ps5upload-13.1.7.elf",
-      "size": 14461912,
-      "updated_at": "2026-12-05T19:57:58Z",
-      "digest": "sha256:b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf"
     }
   },
   {
