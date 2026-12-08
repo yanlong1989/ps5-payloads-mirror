@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.15` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-08` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.15.elf) |
+| **ps5upload** | `v13.1.16` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-08` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.16.elf) |
 | **onionHEN** | `v1.0.0-beta3` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-07` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf) |
 | **ps5-web-file-manager** | `v1.15b` | A file manager for PS5 with a web UI | `2026-12-07` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.15b.elf) |
 | **WebKit-Autoloader-Installer** | `v0.9.0` | Installs WebKit Autoloader on homescreen (FW 7.00-13.60) | `2026-12-07` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.9.0.elf) |
