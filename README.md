@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.18` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-08` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.18.elf) |
+| **ps5upload** | `v13.1.19` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-08` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.19.elf) |
 | **NeoEnabler** | `v0.8.0` | Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions | `2026-12-08` | [Source](https://github.com/gasb07/NeoEnabler/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.8.0.elf) |
 | **ps-patch-system** | `48007192576` | App patching system | `2026-12-08` | [Source](https://github.com/illusionyy/ps-patch-system/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps-patch-system_48007192576.elf) |
 | **onionHEN** | `v1.0.0-beta3` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-07` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf) |
