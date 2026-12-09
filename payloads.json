@@ -23,6 +23,51 @@
     }
   },
   {
+    "name": "onionHEN",
+    "filename": "onionHEN_v1.0.0-beta4.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta4.elf",
+    "source": "https://github.com/aydencharles/onionHEN/releases",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+    "last_update": "2026-12-09",
+    "version": "v1.0.0-beta4",
+    "category": "System & Jailbreak",
+    "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+    "payload_size": 1687880,
+    "source_asset": {
+      "release_id": 475359182,
+      "id": 855856106,
+      "name": "OnionHEN.elf",
+      "size": 1687880,
+      "updated_at": "2026-12-09T14:58:15Z",
+      "digest": "sha256:3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf"
+    }
+  },
+  {
+    "name": "ps5-dump-forge",
+    "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+    "description": "A toolkit for working with PS5 game dumps",
+    "category": "Games",
+    "asset_pattern": "^ps5-dump-forge-[^/]+-ps5\\.elf$",
+    "filename": "ps5-dump-forge_v0.6.3.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.3.elf",
+    "version": "v0.6.3",
+    "last_update": "2026-12-09",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
+    "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
+    "payload_size": 20581568,
+    "source_asset": {
+      "release_id": 475204667,
+      "id": 855442326,
+      "name": "ps5-dump-forge-0.6.3-ps5.elf",
+      "size": 20581568,
+      "updated_at": "2026-12-09T13:07:27Z",
+      "digest": "sha256:c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf"
+    }
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v13.1.20.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.20.elf",
@@ -90,28 +135,6 @@
     }
   },
   {
-    "name": "onionHEN",
-    "filename": "onionHEN_v1.0.0-beta3.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf",
-    "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
-    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-    "last_update": "2026-12-07",
-    "version": "v1.0.0-beta3",
-    "category": "System & Jailbreak",
-    "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
-    "payload_size": 4366920,
-    "source_asset": {
-      "release_id": 471833717,
-      "id": 843964757,
-      "name": "OnionHEN.elf",
-      "size": 4366920,
-      "updated_at": "2026-12-07T05:02:27Z",
-      "digest": "sha256:a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf"
-    }
-  },
-  {
     "name": "ps5-web-file-manager",
     "filename": "ps5-web-file-manager_v1.15b.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.15b.elf",
@@ -175,29 +198,6 @@
       "updated_at": "2026-12-05T00:31:06Z",
       "digest": "sha256:43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf"
-    }
-  },
-  {
-    "name": "ps5-dump-forge",
-    "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "description": "A toolkit for working with PS5 game dumps",
-    "category": "Games",
-    "asset_pattern": "^ps5-dump-forge-[^/]+-ps5\\.elf$",
-    "filename": "ps5-dump-forge_v0.6.2.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.2.elf",
-    "version": "v0.6.2",
-    "last_update": "2026-12-05",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
-    "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
-    "payload_size": 19418304,
-    "source_asset": {
-      "release_id": 470364141,
-      "id": 836881883,
-      "name": "ps5-dump-forge-0.6.2-ps5.elf",
-      "size": 19418304,
-      "updated_at": "2026-12-05T13:54:10Z",
-      "digest": "sha256:8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf"
     }
   },
   {
