@@ -1,5 +1,28 @@
 [
   {
+    "name": "ps5-exporter",
+    "source": "https://github.com/Marice/ps5-exporter/releases",
+    "description": "Prometheus exporter for a jailbroken PS5",
+    "category": "Monitoring & Debugging",
+    "asset_pattern": "^ps5-exporter\\.elf$",
+    "filename": "ps5-exporter_v0.3.2.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-exporter_v0.3.2.elf",
+    "version": "v0.3.2",
+    "last_update": "2026-12-09",
+    "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
+    "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
+    "payload_size": 189280,
+    "source_asset": {
+      "release_id": 474847759,
+      "id": 854365116,
+      "name": "ps5-exporter.elf",
+      "size": 189280,
+      "updated_at": "2026-12-09T08:00:33Z",
+      "digest": "sha256:89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
+      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf"
+    }
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v13.1.20.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.20.elf",
@@ -609,29 +632,6 @@
       "updated_at": "2026-10-23T10:00:14Z",
       "digest": "sha256:4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "url": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf"
-    }
-  },
-  {
-    "name": "ps5-exporter",
-    "source": "https://github.com/Marice/ps5-exporter/releases",
-    "description": "Prometheus exporter for a jailbroken PS5",
-    "category": "Monitoring & Debugging",
-    "asset_pattern": "^ps5-exporter\\.elf$",
-    "filename": "ps5-exporter_v0.3.1.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-exporter_v0.3.1.elf",
-    "version": "v0.3.1",
-    "last_update": "2026-10-19",
-    "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
-    "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
-    "payload_size": 189280,
-    "source_asset": {
-      "release_id": 417541358,
-      "id": 656891063,
-      "name": "ps5-exporter.elf",
-      "size": 189280,
-      "updated_at": "2026-10-19T17:10:18Z",
-      "digest": "sha256:ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
-      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf"
     }
   },
   {
