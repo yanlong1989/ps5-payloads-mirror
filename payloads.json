@@ -1,24 +1,46 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.26.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.26.elf",
+    "filename": "ps5upload_v13.1.27.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.27.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/ps5upload-13.1.26.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/ps5upload-13.1.27.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-10",
-    "version": "v13.1.26",
+    "last_update": "2026-12-11",
+    "version": "v13.1.27",
     "category": "Networking & Servers",
-    "checksum": "fdfd94e3ce1815476352b66e14280298053fa8e81c89e00716d1a81b6eec4191",
-    "payload_size": 15011192,
+    "checksum": "080b6aa80d0a91f62d89cf92fe3a076f39a5d739e3021de680c967a012307138",
+    "payload_size": 15011256,
     "source_asset": {
-      "release_id": 477393949,
-      "id": 862566423,
-      "name": "ps5upload-13.1.26.elf",
-      "size": 15011192,
-      "updated_at": "2026-12-10T22:12:47Z",
-      "digest": "sha256:fdfd94e3ce1815476352b66e14280298053fa8e81c89e00716d1a81b6eec4191",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/ps5upload-13.1.26.elf"
+      "release_id": 477679883,
+      "id": 863724029,
+      "name": "ps5upload-13.1.27.elf",
+      "size": 15011256,
+      "updated_at": "2026-12-11T04:34:22Z",
+      "digest": "sha256:080b6aa80d0a91f62d89cf92fe3a076f39a5d739e3021de680c967a012307138",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/ps5upload-13.1.27.elf"
+    }
+  },
+  {
+    "name": "onionHEN",
+    "filename": "onionHEN_v1.0.0-beta1.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta1.elf",
+    "source": "https://github.com/aydencharles/onionHEN/releases",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta1/OnionHEN.elf",
+    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+    "last_update": "2026-12-11",
+    "version": "v1.0.0-beta1",
+    "category": "System & Jailbreak",
+    "checksum": "4c834d121a7f9d44c8a46b7347fd572b7aa9583ecf4347b58a70ff65479d24b1",
+    "payload_size": 4367872,
+    "source_asset": {
+      "release_id": 477682146,
+      "id": 863731995,
+      "name": "OnionHEN.elf",
+      "size": 4367872,
+      "updated_at": "2026-12-11T04:37:28Z",
+      "digest": "sha256:4c834d121a7f9d44c8a46b7347fd572b7aa9583ecf4347b58a70ff65479d24b1",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta1/OnionHEN.elf"
     }
   },
   {
@@ -42,28 +64,6 @@
       "updated_at": "2026-12-10T14:05:57Z",
       "digest": "sha256:aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
       "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf"
-    }
-  },
-  {
-    "name": "onionHEN",
-    "filename": "onionHEN_v1.0.0-beta5.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta5.elf",
-    "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
-    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-    "last_update": "2026-12-10",
-    "version": "v1.0.0-beta5",
-    "category": "System & Jailbreak",
-    "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
-    "payload_size": 1714744,
-    "source_asset": {
-      "release_id": 476932108,
-      "id": 861123941,
-      "name": "OnionHEN.elf",
-      "size": 1714744,
-      "updated_at": "2026-12-10T15:59:27Z",
-      "digest": "sha256:ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf"
     }
   },
   {
