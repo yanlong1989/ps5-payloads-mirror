@@ -22,6 +22,28 @@
     }
   },
   {
+    "name": "onionHEN",
+    "filename": "onionHEN_v1.0.0-beta8.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta8.elf",
+    "source": "https://github.com/aydencharles/onionHEN/releases",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
+    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+    "last_update": "2026-12-14",
+    "version": "v1.0.0-beta8",
+    "category": "System & Jailbreak",
+    "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
+    "payload_size": 1741208,
+    "source_asset": {
+      "release_id": 481668680,
+      "id": 879765092,
+      "name": "OnionHEN.elf",
+      "size": 1741208,
+      "updated_at": "2026-12-14T13:14:06Z",
+      "digest": "sha256:599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf"
+    }
+  },
+  {
     "name": "kraken-mount",
     "source": "https://github.com/quer3q/kraken-mount/releases",
     "description": "Mounts PS5 game dumps from PKG, folders, and compressed images.",
@@ -42,28 +64,6 @@
       "updated_at": "2026-12-13T11:38:30Z",
       "digest": "sha256:bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
       "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf"
-    }
-  },
-  {
-    "name": "onionHEN",
-    "filename": "onionHEN_v1.0.0-beta7.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta7.elf",
-    "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
-    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-    "last_update": "2026-12-13",
-    "version": "v1.0.0-beta7",
-    "category": "System & Jailbreak",
-    "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
-    "payload_size": 1735800,
-    "source_asset": {
-      "release_id": 480377611,
-      "id": 874490926,
-      "name": "OnionHEN.elf",
-      "size": 1735800,
-      "updated_at": "2026-12-13T12:19:33Z",
-      "digest": "sha256:7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf"
     }
   },
   {
