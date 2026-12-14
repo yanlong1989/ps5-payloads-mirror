@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.37` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-14` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.37.elf) |
+| **ps5upload** | `v13.1.38` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-14` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.38.elf) |
 | **kraken-mount** | `v0.5.0` | Mounts PS5 game dumps from PKG, folders, and compressed images. | `2026-12-13` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.5.0.elf) |
 | **onionHEN** | `v1.0.0-beta7` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-13` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta7.elf) |
 | **ps5-dump-forge** | `v0.6.4` | A toolkit for working with PS5 game dumps | `2026-12-12` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.4.elf) |
