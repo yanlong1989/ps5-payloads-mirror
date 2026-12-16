@@ -46,6 +46,28 @@
     }
   },
   {
+    "name": "ps5-web-file-manager",
+    "filename": "ps5-web-file-manager_v1.17.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.17.elf",
+    "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+    "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+    "description": "A file manager for PS5 with a web UI",
+    "last_update": "2026-12-16",
+    "version": "v1.17",
+    "category": "Files & Saves",
+    "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+    "payload_size": 1035760,
+    "source_asset": {
+      "release_id": 485283224,
+      "id": 891896600,
+      "name": "web-file-mgr-v1.17.elf",
+      "size": 1035760,
+      "updated_at": "2026-12-16T18:41:14Z",
+      "digest": "sha256:0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf"
+    }
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v13.1.38.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.38.elf",
@@ -156,28 +178,6 @@
       "updated_at": "2026-12-09T08:00:33Z",
       "digest": "sha256:89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
       "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf"
-    }
-  },
-  {
-    "name": "ps5-web-file-manager",
-    "filename": "ps5-web-file-manager_v1.16.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.16.elf",
-    "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-    "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
-    "description": "A file manager for PS5 with a web UI",
-    "last_update": "2026-12-09",
-    "version": "v1.16",
-    "category": "Files & Saves",
-    "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
-    "payload_size": 1019312,
-    "source_asset": {
-      "release_id": 475491984,
-      "id": 856235032,
-      "name": "web-file-mgr-v1.16.elf",
-      "size": 1019312,
-      "updated_at": "2026-12-09T16:32:01Z",
-      "digest": "sha256:ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf"
     }
   },
   {
