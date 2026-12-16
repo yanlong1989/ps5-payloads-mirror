@@ -23,6 +23,29 @@
     }
   },
   {
+    "name": "PrefBar",
+    "source": "https://github.com/X1NONs/PrefBar/releases",
+    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+    "category": "Monitoring & Debugging",
+    "asset_pattern": "^prefbar[^/]*\\.elf$",
+    "filename": "PrefBar_v0.4.0.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.4.0.elf",
+    "version": "v0.4.0",
+    "last_update": "2026-12-16",
+    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+    "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+    "payload_size": 1201200,
+    "source_asset": {
+      "release_id": 484524615,
+      "id": 889627034,
+      "name": "Prefbar_V0.4.0.elf",
+      "size": 1201200,
+      "updated_at": "2026-12-16T09:14:14Z",
+      "digest": "sha256:908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf"
+    }
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v13.1.38.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.38.elf",
@@ -358,29 +381,6 @@
       "updated_at": "2026-11-27T12:15:24Z",
       "digest": "sha256:833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
       "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf"
-    }
-  },
-  {
-    "name": "PrefBar",
-    "source": "https://github.com/X1NONs/PrefBar/releases",
-    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-    "category": "Monitoring & Debugging",
-    "asset_pattern": "^prefbar[^/]*\\.elf$",
-    "filename": "PrefBar_v0.3.1.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
-    "version": "v0.3.1",
-    "last_update": "2026-11-24",
-    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
-    "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-    "payload_size": 1099552,
-    "source_asset": {
-      "release_id": 456918389,
-      "id": 787632201,
-      "name": "Prefbar_V0.3.1.elf",
-      "size": 1099552,
-      "updated_at": "2026-11-24T15:00:24Z",
-      "digest": "sha256:b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf"
     }
   },
   {
