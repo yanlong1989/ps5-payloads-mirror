@@ -22,6 +22,28 @@
     }
   },
   {
+    "name": "onionHEN",
+    "filename": "onionHEN_v1.0.0-beta9.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta9.elf",
+    "source": "https://github.com/aydencharles/onionHEN/releases",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+    "last_update": "2026-12-17",
+    "version": "v1.0.0-beta9",
+    "category": "System & Jailbreak",
+    "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
+    "payload_size": 1740264,
+    "source_asset": {
+      "release_id": 485860872,
+      "id": 894084680,
+      "name": "OnionHEN.elf",
+      "size": 1740264,
+      "updated_at": "2026-12-17T05:01:07Z",
+      "digest": "sha256:f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf"
+    }
+  },
+  {
     "name": "kstuff-ng",
     "source": "https://github.com/EchoStretch/kstuff-ng/releases",
     "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
@@ -109,28 +131,6 @@
       "updated_at": "2026-12-16T20:57:09Z",
       "digest": "sha256:93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
       "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf"
-    }
-  },
-  {
-    "name": "onionHEN",
-    "filename": "onionHEN_v1.0.0-beta8.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta8.elf",
-    "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
-    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-    "last_update": "2026-12-14",
-    "version": "v1.0.0-beta8",
-    "category": "System & Jailbreak",
-    "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
-    "payload_size": 1741208,
-    "source_asset": {
-      "release_id": 481668680,
-      "id": 879765092,
-      "name": "OnionHEN.elf",
-      "size": 1741208,
-      "updated_at": "2026-12-14T13:14:06Z",
-      "digest": "sha256:599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf"
     }
   },
   {
