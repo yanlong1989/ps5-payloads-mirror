@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.45` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-19` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.45.elf) |
+| **ps5upload** | `v13.1.46` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-19` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.46.elf) |
 | **ps5-dump-forge** | `v0.7.0` | A toolkit for working with PS5 game dumps | `2026-12-19` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf) |
 | **garlic-savemgr** | `v2.0.8` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-19` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8.elf) |
 | **kraken-mount** | `v0.6.0` | Mounts PS5 game dumps from PKG, folders, and compressed images. | `2026-12-19` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.0.elf) |

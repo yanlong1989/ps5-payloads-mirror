@@ -1,24 +1,24 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.45.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.45.elf",
+    "filename": "ps5upload_v13.1.46.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.46.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/ps5upload-13.1.46.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-19",
-    "version": "v13.1.45",
+    "version": "v13.1.46",
     "category": "Networking & Servers",
-    "checksum": "4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d",
+    "checksum": "2d555c400bf95a1ed1d6f73557d3971a78a0464fe93a9eb83876b733adb0726c",
     "payload_size": 12531168,
     "source_asset": {
-      "release_id": 488907310,
-      "id": 905079905,
-      "name": "ps5upload-13.1.45.elf",
+      "release_id": 489470474,
+      "id": 907814725,
+      "name": "ps5upload-13.1.46.elf",
       "size": 12531168,
-      "updated_at": "2026-12-19T08:23:55Z",
-      "digest": "sha256:4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf"
+      "updated_at": "2026-12-19T21:37:34Z",
+      "digest": "sha256:2d555c400bf95a1ed1d6f73557d3971a78a0464fe93a9eb83876b733adb0726c",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/ps5upload-13.1.46.elf"
     }
   },
   {
