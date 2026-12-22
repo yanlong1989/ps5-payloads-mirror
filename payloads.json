@@ -68,6 +68,52 @@
     }
   },
   {
+    "name": "ps5-web-file-manager",
+    "filename": "ps5-web-file-manager_v1.18.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf",
+    "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+    "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
+    "description": "A file manager for PS5 with a web UI",
+    "last_update": "2026-12-22",
+    "version": "v1.18",
+    "category": "Files & Saves",
+    "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+    "payload_size": 1084968,
+    "source_asset": {
+      "release_id": 493246440,
+      "id": 922936168,
+      "name": "web-file-mgr-v1.18.elf",
+      "size": 1084968,
+      "updated_at": "2026-12-22T17:25:55Z",
+      "digest": "sha256:256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf"
+    }
+  },
+  {
+    "name": "ShadowMountPlus",
+    "filename": "ShadowMountPlus_1.7beta13.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta13.elf",
+    "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip",
+    "extract_file": "shadowmountplus.elf",
+    "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
+    "last_update": "2026-12-22",
+    "version": "1.7beta13",
+    "category": "Games",
+    "checksum": "726728b27aa1954e6bc1bf5a7559da0c5c7981abc890cb517c219700ceab37cb",
+    "include_prereleases": true,
+    "payload_size": 3643120,
+    "source_asset": {
+      "release_id": 493196948,
+      "id": 922885686,
+      "name": "ShadowMountPlus_1.7beta13.zip",
+      "size": 1907337,
+      "updated_at": "2026-12-22T17:15:46Z",
+      "digest": "sha256:14091b0d8b5cf50b25fe150f6f2735636f769dd9d2513408829121692fa9a14c",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip"
+    }
+  },
+  {
     "name": "onionHEN",
     "filename": "onionHEN_v1.0.0-beta10.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta10.elf",
@@ -178,28 +224,6 @@
       "updated_at": "2026-12-16T09:14:14Z",
       "digest": "sha256:908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
       "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf"
-    }
-  },
-  {
-    "name": "ps5-web-file-manager",
-    "filename": "ps5-web-file-manager_v1.17.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.17.elf",
-    "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-    "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
-    "description": "A file manager for PS5 with a web UI",
-    "last_update": "2026-12-16",
-    "version": "v1.17",
-    "category": "Files & Saves",
-    "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
-    "payload_size": 1035760,
-    "source_asset": {
-      "release_id": 485283224,
-      "id": 891896600,
-      "name": "web-file-mgr-v1.17.elf",
-      "size": 1035760,
-      "updated_at": "2026-12-16T18:41:14Z",
-      "digest": "sha256:0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf"
     }
   },
   {
@@ -539,30 +563,6 @@
       "updated_at": "2026-11-13T12:01:59Z",
       "digest": "sha256:520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf"
-    }
-  },
-  {
-    "name": "ShadowMountPlus",
-    "filename": "ShadowMountPlus_1.7beta12.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf",
-    "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip",
-    "extract_file": "shadowmountplus.elf",
-    "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
-    "last_update": "2026-11-08",
-    "version": "1.7beta12",
-    "category": "Games",
-    "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-    "include_prereleases": true,
-    "payload_size": 3626576,
-    "source_asset": {
-      "release_id": 438487450,
-      "id": 725052152,
-      "name": "ShadowMountPlus_1.7beta12.zip",
-      "size": 1909083,
-      "updated_at": "2026-11-08T20:06:09Z",
-      "digest": "sha256:765c90faf917f0530a86d3aca1102941d1460a3ca9dff3faf3cbb5a2f9ff16f4",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip"
     }
   },
   {
