@@ -22,6 +22,29 @@
     }
   },
   {
+    "name": "kraken-mount",
+    "source": "https://github.com/quer3q/kraken-mount/releases",
+    "description": "Mounts PS5 game dumps from PKG, folders, and compressed images.",
+    "category": "Games",
+    "asset_pattern": "^kraken-mount\\.elf$",
+    "filename": "kraken-mount_v0.6.2.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.2.elf",
+    "version": "v0.6.2",
+    "last_update": "2026-12-23",
+    "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
+    "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
+    "payload_size": 7947888,
+    "source_asset": {
+      "release_id": 494296907,
+      "id": 926954889,
+      "name": "kraken-mount.elf",
+      "size": 7947888,
+      "updated_at": "2026-12-23T09:09:59Z",
+      "digest": "sha256:ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf"
+    }
+  },
+  {
     "name": "ps5-dump-forge",
     "source": "https://github.com/quer3q/ps5-dump-forge/releases",
     "description": "A toolkit for working with PS5 game dumps",
@@ -42,29 +65,6 @@
       "updated_at": "2026-12-22T15:10:23Z",
       "digest": "sha256:c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
       "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf"
-    }
-  },
-  {
-    "name": "kraken-mount",
-    "source": "https://github.com/quer3q/kraken-mount/releases",
-    "description": "Mounts PS5 game dumps from PKG, folders, and compressed images.",
-    "category": "Games",
-    "asset_pattern": "^kraken-mount\\.elf$",
-    "filename": "kraken-mount_v0.6.1.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.1.elf",
-    "version": "v0.6.1",
-    "last_update": "2026-12-22",
-    "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
-    "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
-    "payload_size": 7947952,
-    "source_asset": {
-      "release_id": 493082889,
-      "id": 922397821,
-      "name": "kraken-mount.elf",
-      "size": 7947952,
-      "updated_at": "2026-12-22T15:33:41Z",
-      "digest": "sha256:7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf"
     }
   },
   {
