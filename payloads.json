@@ -92,26 +92,26 @@
   },
   {
     "name": "ShadowMountPlus",
-    "filename": "ShadowMountPlus_1.7beta13a.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta13a.elf",
+    "filename": "ShadowMountPlus_1.17beta13b.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.17beta13b.elf",
     "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13a/ShadowMountPlus_1.7beta13a.zip",
+    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/ShadowMountPlus_1.17beta13b.zip",
     "extract_file": "shadowmountplus.elf",
     "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
     "last_update": "2026-12-23",
-    "version": "1.7beta13a",
+    "version": "1.17beta13b",
     "category": "Games",
-    "checksum": "e1a3e3ef181c361ad70a137a259103ebf2ac53bc2e2e8350315eebd2cda234af",
+    "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
     "include_prereleases": true,
     "payload_size": 3643120,
     "source_asset": {
-      "release_id": 494931681,
-      "id": 929322474,
-      "name": "ShadowMountPlus_1.7beta13a.zip",
-      "size": 1909005,
-      "updated_at": "2026-12-23T17:08:58Z",
-      "digest": "sha256:2c057b121ff9050bf8da80a5b941f9cdf7766a142fc1dbdc209722369d2f1fa2",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13a/ShadowMountPlus_1.7beta13a.zip"
+      "release_id": 494964967,
+      "id": 929445837,
+      "name": "ShadowMountPlus_1.17beta13b.zip",
+      "size": 1908961,
+      "updated_at": "2026-12-23T17:33:32Z",
+      "digest": "sha256:2669eae40df316aead92a179d8f6213bc331a2dd155bdbaab006cef1c352c184",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/ShadowMountPlus_1.17beta13b.zip"
     }
   },
   {
