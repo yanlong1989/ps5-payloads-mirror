@@ -68,6 +68,29 @@
     }
   },
   {
+    "name": "WelcomeHubActivator",
+    "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
+    "description": "A PS5 ELF payload that enables the Welcome Hub.",
+    "category": "Utilities & Tools",
+    "asset_pattern": "^WelcomeHubActivator-v[^/]+\\.elf$",
+    "filename": "WelcomeHubActivator_v1.3.0.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/WelcomeHubActivator_v1.3.0.elf",
+    "version": "v1.3.0",
+    "last_update": "2026-12-23",
+    "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+    "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+    "payload_size": 1121120,
+    "source_asset": {
+      "release_id": 494513760,
+      "id": 927779899,
+      "name": "WelcomeHubActivator-v1.3.0.elf",
+      "size": 1121120,
+      "updated_at": "2026-12-23T12:01:03Z",
+      "digest": "sha256:fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf"
+    }
+  },
+  {
     "name": "ps5-web-file-manager",
     "filename": "ps5-web-file-manager_v1.18.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf",
@@ -608,29 +631,6 @@
       "updated_at": "2026-10-31T19:42:12Z",
       "digest": "sha256:577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
       "url": "https://github.com/Marice/ps5-smbd/releases/download/v0.3.0/ps5-smbd.elf"
-    }
-  },
-  {
-    "name": "WelcomeHubActivator",
-    "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
-    "description": "A PS5 ELF payload that enables the Welcome Hub.",
-    "category": "Utilities & Tools",
-    "asset_pattern": "^WelcomeHubActivator-v[^/]+\\.elf$",
-    "filename": "WelcomeHubActivator_v1.2.0.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/WelcomeHubActivator_v1.2.0.elf",
-    "version": "v1.2.0",
-    "last_update": "2026-10-23",
-    "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
-    "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
-    "payload_size": 1103768,
-    "source_asset": {
-      "release_id": 422265233,
-      "id": 670262634,
-      "name": "WelcomeHubActivator-v1.2.0.elf",
-      "size": 1103768,
-      "updated_at": "2026-10-23T20:08:02Z",
-      "digest": "sha256:f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
-      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf"
     }
   },
   {
