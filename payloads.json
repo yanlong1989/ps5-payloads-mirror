@@ -90,6 +90,29 @@
     }
   },
   {
+    "name": "garlic-savemgr",
+    "filename": "garlic-savemgr_v2.0.8-sdk050.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk050.elf",
+    "source": "https://github.com/earthonion/garlic-savemgr/releases",
+    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk050/garlic-savemgr.elf",
+    "asset_pattern": "^garlic-savemgr\\.elf$",
+    "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+    "last_update": "2026-12-24",
+    "version": "v2.0.8-sdk050",
+    "category": "Files & Saves",
+    "checksum": "17019fda76c51bcd149adee92b6641d82aa4d27b039e03b90093e2d7d38bf5e4",
+    "payload_size": 1885080,
+    "source_asset": {
+      "release_id": 496705211,
+      "id": 937253210,
+      "name": "garlic-savemgr.elf",
+      "size": 1885080,
+      "updated_at": "2026-12-24T23:11:07Z",
+      "digest": "sha256:17019fda76c51bcd149adee92b6641d82aa4d27b039e03b90093e2d7d38bf5e4",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk050/garlic-savemgr.elf"
+    }
+  },
+  {
     "name": "kraken-mount",
     "source": "https://github.com/quer3q/kraken-mount/releases",
     "description": "Mounts PS5 game dumps from PKG, folders, and compressed images.",
@@ -268,29 +291,6 @@
       "updated_at": "2026-12-21T20:58:39Z",
       "digest": "sha256:5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
       "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf"
-    }
-  },
-  {
-    "name": "garlic-savemgr",
-    "filename": "garlic-savemgr_v2.0.8.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8.elf",
-    "source": "https://github.com/earthonion/garlic-savemgr/releases",
-    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
-    "asset_pattern": "^garlic-savemgr\\.elf$",
-    "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-    "last_update": "2026-12-19",
-    "version": "v2.0.8",
-    "category": "Files & Saves",
-    "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
-    "payload_size": 1885080,
-    "source_asset": {
-      "release_id": 489074437,
-      "id": 905922281,
-      "name": "garlic-savemgr.elf",
-      "size": 1885080,
-      "updated_at": "2026-12-19T12:37:35Z",
-      "digest": "sha256:136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf"
     }
   },
   {
