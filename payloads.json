@@ -1,24 +1,46 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v14.0.1.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.1.elf",
+    "filename": "ps5upload_v14.0.2.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.2.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-24",
-    "version": "v14.0.1",
+    "version": "v14.0.2",
     "category": "Networking & Servers",
-    "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
-    "payload_size": 12656384,
+    "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
+    "payload_size": 12656672,
     "source_asset": {
-      "release_id": 496149368,
-      "id": 934675079,
-      "name": "ps5upload-14.0.1.elf",
-      "size": 12656384,
-      "updated_at": "2026-12-24T13:26:55Z",
-      "digest": "sha256:25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf"
+      "release_id": 496546564,
+      "id": 936448337,
+      "name": "ps5upload-14.0.2.elf",
+      "size": 12656672,
+      "updated_at": "2026-12-24T19:48:54Z",
+      "digest": "sha256:4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf"
+    }
+  },
+  {
+    "name": "nanoDNS",
+    "filename": "nanoDNS_0.4a.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4a.elf",
+    "source": "https://github.com/drakmor/nanoDNS/releases",
+    "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+    "description": "Local DNS proxy server",
+    "last_update": "2026-12-24",
+    "version": "0.4a",
+    "category": "Networking & Servers",
+    "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+    "payload_size": 132360,
+    "source_asset": {
+      "release_id": 496527764,
+      "id": 936361782,
+      "name": "nanodns.elf",
+      "size": 132360,
+      "updated_at": "2026-12-24T19:27:56Z",
+      "digest": "sha256:9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf"
     }
   },
   {
@@ -134,6 +156,28 @@
       "updated_at": "2026-12-22T17:25:55Z",
       "digest": "sha256:256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf"
+    }
+  },
+  {
+    "name": "ftpsrv-drakmor",
+    "filename": "ftpsrv-drakmor_1.16.1-ng.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv-drakmor_1.16.1-ng.elf",
+    "source": "https://github.com/drakmor/ftpsrv/releases",
+    "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
+    "description": "drakmor's fork of ftpsrv",
+    "last_update": "2026-12-22",
+    "version": "1.16.1-ng",
+    "category": "Networking & Servers",
+    "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
+    "payload_size": 230640,
+    "source_asset": {
+      "release_id": 493193704,
+      "id": 936373727,
+      "name": "ftpsrv-ps5.elf",
+      "size": 230640,
+      "updated_at": "2026-12-24T19:30:50Z",
+      "digest": "sha256:e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf"
     }
   },
   {
@@ -723,28 +767,6 @@
     }
   },
   {
-    "name": "ftpsrv-drakmor",
-    "filename": "ftpsrv-drakmor_1.16-ng-stable.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv-drakmor_1.16-ng-stable.elf",
-    "source": "https://github.com/drakmor/ftpsrv/releases",
-    "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
-    "description": "drakmor's fork of ftpsrv",
-    "last_update": "2026-09-20",
-    "version": "1.16-ng-stable",
-    "category": "Networking & Servers",
-    "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
-    "payload_size": 230640,
-    "source_asset": {
-      "release_id": 392569658,
-      "id": 577536549,
-      "name": "ftpsrv-ps5.elf",
-      "size": 230640,
-      "updated_at": "2026-09-20T20:49:26Z",
-      "digest": "sha256:f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
-      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf"
-    }
-  },
-  {
     "name": "ps5-linux-loader",
     "filename": "ps5-linux-loader_v2.5.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-linux-loader_v2.5.elf",
@@ -787,28 +809,6 @@
       "updated_at": "2026-08-24T14:44:15Z",
       "digest": "sha256:91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
       "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf"
-    }
-  },
-  {
-    "name": "nanoDNS",
-    "filename": "nanoDNS_0.4_fea649cea754.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4_fea649cea754.elf",
-    "source": "https://github.com/drakmor/nanoDNS/releases",
-    "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-    "description": "Local DNS proxy server",
-    "last_update": "2026-08-04",
-    "version": "0.4",
-    "category": "Networking & Servers",
-    "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
-    "payload_size": 132352,
-    "source_asset": {
-      "release_id": 365071805,
-      "id": 922756866,
-      "name": "nanodns.elf",
-      "size": 132352,
-      "updated_at": "2026-12-22T16:48:26Z",
-      "digest": "sha256:fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf"
     }
   },
   {
