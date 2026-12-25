@@ -68,6 +68,28 @@
     }
   },
   {
+    "name": "ps5debug-NG",
+    "filename": "ps5debug-NG_1.3.4.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.4.elf",
+    "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
+    "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
+    "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
+    "last_update": "2026-12-25",
+    "version": "1.3.4",
+    "category": "Monitoring & Debugging",
+    "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
+    "payload_size": 4076072,
+    "source_asset": {
+      "release_id": 497413158,
+      "id": 941096179,
+      "name": "ps5debug-NG_v1.3.4.elf",
+      "size": 4076072,
+      "updated_at": "2026-12-25T14:40:22Z",
+      "digest": "sha256:befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
+      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf"
+    }
+  },
+  {
     "name": "nanoDNS",
     "filename": "nanoDNS_0.4a.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4a.elf",
@@ -494,28 +516,6 @@
       "updated_at": "2026-11-29T14:59:45Z",
       "digest": "sha256:4ad1d8c60e62a0a8a1e55c5241116e9b5a6e7e14f7989e7fa3b62ef862e0e844",
       "url": "https://github.com/heni0xyz/PS5Save/releases/download/v4/backup.elf"
-    }
-  },
-  {
-    "name": "ps5debug-NG",
-    "filename": "ps5debug-NG_1.3.3.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.3.elf",
-    "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
-    "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
-    "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
-    "last_update": "2026-11-29",
-    "version": "1.3.3",
-    "category": "Monitoring & Debugging",
-    "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
-    "payload_size": 4059688,
-    "source_asset": {
-      "release_id": 462620366,
-      "id": 809651865,
-      "name": "ps5debug-NG_v1.3.3.elf",
-      "size": 4059688,
-      "updated_at": "2026-11-29T19:50:21Z",
-      "digest": "sha256:f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
-      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf"
     }
   },
   {
