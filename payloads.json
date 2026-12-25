@@ -45,6 +45,29 @@
     }
   },
   {
+    "name": "kraken-mount",
+    "source": "https://github.com/quer3q/kraken-mount/releases",
+    "description": "Mounts PS5 game dumps from PKG, folders, and compressed images.",
+    "category": "Games",
+    "asset_pattern": "^kraken-mount\\.elf$",
+    "filename": "kraken-mount_v0.6.3.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.3.elf",
+    "version": "v0.6.3",
+    "last_update": "2026-12-25",
+    "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
+    "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
+    "payload_size": 7947888,
+    "source_asset": {
+      "release_id": 497285091,
+      "id": 940423366,
+      "name": "kraken-mount.elf",
+      "size": 7947888,
+      "updated_at": "2026-12-25T12:07:33Z",
+      "digest": "sha256:8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf"
+    }
+  },
+  {
     "name": "nanoDNS",
     "filename": "nanoDNS_0.4a.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4a.elf",
@@ -110,29 +133,6 @@
       "updated_at": "2026-12-24T21:05:45Z",
       "digest": "sha256:caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
       "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf"
-    }
-  },
-  {
-    "name": "kraken-mount",
-    "source": "https://github.com/quer3q/kraken-mount/releases",
-    "description": "Mounts PS5 game dumps from PKG, folders, and compressed images.",
-    "category": "Games",
-    "asset_pattern": "^kraken-mount\\.elf$",
-    "filename": "kraken-mount_v0.6.2.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.2.elf",
-    "version": "v0.6.2",
-    "last_update": "2026-12-23",
-    "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
-    "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
-    "payload_size": 7947888,
-    "source_asset": {
-      "release_id": 494296907,
-      "id": 926954889,
-      "name": "kraken-mount.elf",
-      "size": 7947888,
-      "updated_at": "2026-12-23T09:09:59Z",
-      "digest": "sha256:ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf"
     }
   },
   {
