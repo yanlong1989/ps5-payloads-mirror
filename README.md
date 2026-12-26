@@ -42,8 +42,9 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
 | **zftpd** | `v1.8.0` | Zero-copy FTP/HTTP Server | `2026-12-26` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.8.0.elf) |
+| **ps5upload** | `v14.0.6` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-26` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.6.elf) |
+| **PSWloader** | `v1.4.2` | Boots a custom UEFI to run Windows 11 natively on PS5 | `2026-12-26` | [Source](https://github.com/mr-Native/PSWloader/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.2.elf) |
 | **garlic-savemgr** | `v2.0.8-sdk-src` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-25` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk-src.elf) |
-| **ps5upload** | `v14.0.5` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-25` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.5.elf) |
 | **kraken-mount** | `v0.6.3` | Mounts PS5 game dumps from PKG, folders, and compressed images. | `2026-12-25` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.3.elf) |
 | **ps5debug-NG** | `1.3.4` | PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. | `2026-12-25` | [Source](https://github.com/Pharaoh2k/ps5debug-NG/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.4.elf) |
 | **nanoDNS** | `0.4a` | Local DNS proxy server | `2026-12-24` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4a.elf) |
@@ -84,7 +85,6 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 | **Lapy-JB-Daemon** | `v1.2` | Standalone homebrew jailbreak daemon for PS5. Mimics etaHEN's jailbreak-on-demand API. | `2026-06-01` | [Source](https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf) |
 | **BackPork** | `0.1` | Lets you sideload system libraries into PS5 games | `2026-04-30` | [Source](https://github.com/BestPig/BackPork/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/BackPork_0.1.elf) |
 | **etaHEN** | `2.5B` | AIO HEN payload | `2025-12-25` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin) |
-| **PSWloader** | `pending` | Boots a custom UEFI to run Windows 11 natively on PS5 | `pending` | [Source](https://github.com/mr-Native/PSWloader/releases) | Pending first sync |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions
