@@ -50,21 +50,21 @@
     "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
     "category": "Loaders",
     "asset_pattern": "^PSWloader\\.elf$",
-    "filename": "PSWloader_v1.4.21.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.21.elf",
-    "version": "v1.4.21",
+    "filename": "PSWloader_v1.4.22.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.22.elf",
+    "version": "v1.4.22",
     "last_update": "2026-12-26",
-    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.21/PSWloader.elf",
-    "checksum": "75a22556aa0b1820f8b7c930ba12b6809b701b0e37e63d7c2ea0d072496e2708",
+    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.22/PSWloader.elf",
+    "checksum": "c42aed850f0d9af3c0dfb6fd0c4dd814d8f2018b55a68548a18f6df4301e334f",
     "payload_size": 9051920,
     "source_asset": {
-      "release_id": 498601640,
-      "id": 947354400,
+      "release_id": 498776459,
+      "id": 948333832,
       "name": "PSWloader.elf",
       "size": 9051920,
-      "updated_at": "2026-12-26T16:12:08Z",
-      "digest": "sha256:75a22556aa0b1820f8b7c930ba12b6809b701b0e37e63d7c2ea0d072496e2708",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.21/PSWloader.elf"
+      "updated_at": "2026-12-26T19:55:14Z",
+      "digest": "sha256:c42aed850f0d9af3c0dfb6fd0c4dd814d8f2018b55a68548a18f6df4301e334f",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.22/PSWloader.elf"
     }
   },
   {
