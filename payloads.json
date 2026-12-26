@@ -24,24 +24,24 @@
   },
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v14.0.9.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.9.elf",
+    "filename": "ps5upload_v14.0.10.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.10.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.9/ps5upload-14.0.9.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-26",
-    "version": "v14.0.9",
+    "version": "v14.0.10",
     "category": "Networking & Servers",
-    "checksum": "ecb9af6a035af2d54e524414cc2bb322d3089ec7ff27c51da8a03f59f5430714",
+    "checksum": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b",
     "payload_size": 12708576,
     "source_asset": {
-      "release_id": 498451043,
-      "id": 946643327,
-      "name": "ps5upload-14.0.9.elf",
+      "release_id": 498619489,
+      "id": 947442356,
+      "name": "ps5upload-14.0.10.elf",
       "size": 12708576,
-      "updated_at": "2026-12-26T13:36:10Z",
-      "digest": "sha256:ecb9af6a035af2d54e524414cc2bb322d3089ec7ff27c51da8a03f59f5430714",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.9/ps5upload-14.0.9.elf"
+      "updated_at": "2026-12-26T16:31:08Z",
+      "digest": "sha256:9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf"
     }
   },
   {
@@ -50,21 +50,21 @@
     "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
     "category": "Loaders",
     "asset_pattern": "^PSWloader\\.elf$",
-    "filename": "PSWloader_v1.4.2.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.2.elf",
-    "version": "v1.4.2",
+    "filename": "PSWloader_v1.4.21.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.21.elf",
+    "version": "v1.4.21",
     "last_update": "2026-12-26",
-    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.2/PSWloader.elf",
-    "checksum": "2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6",
+    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.21/PSWloader.elf",
+    "checksum": "75a22556aa0b1820f8b7c930ba12b6809b701b0e37e63d7c2ea0d072496e2708",
     "payload_size": 9051920,
     "source_asset": {
-      "release_id": 497916803,
-      "id": 943786377,
+      "release_id": 498601640,
+      "id": 947354400,
       "name": "PSWloader.elf",
       "size": 9051920,
-      "updated_at": "2026-12-26T01:30:33Z",
-      "digest": "sha256:2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.2/PSWloader.elf"
+      "updated_at": "2026-12-26T16:12:08Z",
+      "digest": "sha256:75a22556aa0b1820f8b7c930ba12b6809b701b0e37e63d7c2ea0d072496e2708",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.21/PSWloader.elf"
     }
   },
   {
@@ -111,6 +111,28 @@
       "updated_at": "2026-12-26T11:16:51Z",
       "digest": "sha256:14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
       "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf"
+    }
+  },
+  {
+    "name": "BFpilot",
+    "filename": "BFpilot_v0.5.2.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/BFpilot_v0.5.2.elf",
+    "source": "https://github.com/ItsBlurf/BFpilot/releases",
+    "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/bfpilot.elf",
+    "description": "Lightweight PS5 file manager, browser based",
+    "last_update": "2026-12-26",
+    "version": "v0.5.2",
+    "category": "Files & Saves",
+    "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
+    "payload_size": 4536472,
+    "source_asset": {
+      "release_id": 498622335,
+      "id": 947454885,
+      "name": "bfpilot.elf",
+      "size": 4536472,
+      "updated_at": "2026-12-26T16:33:50Z",
+      "digest": "sha256:de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/bfpilot.elf"
     }
   },
   {
@@ -314,28 +336,6 @@
       "updated_at": "2026-12-21T14:26:09Z",
       "digest": "sha256:5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
       "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf"
-    }
-  },
-  {
-    "name": "BFpilot",
-    "filename": "BFpilot_v0.5.1.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/BFpilot_v0.5.1.elf",
-    "source": "https://github.com/ItsBlurf/BFpilot/releases",
-    "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
-    "description": "Lightweight PS5 file manager, browser based",
-    "last_update": "2026-12-21",
-    "version": "v0.5.1",
-    "category": "Files & Saves",
-    "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
-    "payload_size": 4536472,
-    "source_asset": {
-      "release_id": 491850098,
-      "id": 917857610,
-      "name": "bfpilot.elf",
-      "size": 4536472,
-      "updated_at": "2026-12-21T20:58:39Z",
-      "digest": "sha256:5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf"
     }
   },
   {
