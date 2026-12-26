@@ -1,25 +1,25 @@
 [
   {
     "name": "zftpd",
-    "filename": "zftpd_v1.8.0.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.8.0.elf",
+    "filename": "zftpd_v1.8.1.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.8.1.elf",
     "source": "https://github.com/seregonwar/zftpd/releases",
-    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
     "asset_pattern": "zhttp",
     "description": "Zero-copy FTP/HTTP Server",
     "last_update": "2026-12-26",
-    "version": "v1.8.0",
+    "version": "v1.8.1",
     "category": "Networking & Servers",
-    "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
+    "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
     "payload_size": 19295856,
     "source_asset": {
-      "release_id": 497851135,
-      "id": 943446421,
-      "name": "zftpd-ps5-zhttp-v1.8.0.elf",
+      "release_id": 498334348,
+      "id": 946051990,
+      "name": "zftpd-ps5-zhttp-v1.8.1.elf",
       "size": 19295856,
-      "updated_at": "2026-12-26T00:02:52Z",
-      "digest": "sha256:591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf"
+      "updated_at": "2026-12-26T11:22:26Z",
+      "digest": "sha256:8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf"
     }
   },
   {
@@ -88,6 +88,29 @@
       "updated_at": "2026-12-26T07:43:58Z",
       "digest": "sha256:27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
       "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.4.0/WelcomeHubActivator-v1.4.0.elf"
+    }
+  },
+  {
+    "name": "PrefBar",
+    "source": "https://github.com/X1NONs/PrefBar/releases",
+    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+    "category": "Monitoring & Debugging",
+    "asset_pattern": "^prefbar[^/]*\\.elf$",
+    "filename": "PrefBar_v0.4.2.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.4.2.elf",
+    "version": "v0.4.2",
+    "last_update": "2026-12-26",
+    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
+    "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
+    "payload_size": 1201200,
+    "source_asset": {
+      "release_id": 498329579,
+      "id": 946025921,
+      "name": "Prefbar_V0.4.2.elf",
+      "size": 1201200,
+      "updated_at": "2026-12-26T11:16:51Z",
+      "digest": "sha256:14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf"
     }
   },
   {
@@ -178,29 +201,6 @@
       "updated_at": "2026-12-24T19:27:56Z",
       "digest": "sha256:9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
       "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf"
-    }
-  },
-  {
-    "name": "PrefBar",
-    "source": "https://github.com/X1NONs/PrefBar/releases",
-    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-    "category": "Monitoring & Debugging",
-    "asset_pattern": "^prefbar[^/]*\\.elf$",
-    "filename": "PrefBar_v0.4.1.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.4.1.elf",
-    "version": "v0.4.1",
-    "last_update": "2026-12-24",
-    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
-    "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-    "payload_size": 1201200,
-    "source_asset": {
-      "release_id": 496639667,
-      "id": 936916484,
-      "name": "Prefbar_V0.4.1.elf",
-      "size": 1201200,
-      "updated_at": "2026-12-24T21:45:49Z",
-      "digest": "sha256:a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf"
     }
   },
   {
