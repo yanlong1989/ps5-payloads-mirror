@@ -1,5 +1,28 @@
 [
   {
+    "name": "zftpd",
+    "filename": "zftpd_v1.8.0.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.8.0.elf",
+    "source": "https://github.com/seregonwar/zftpd/releases",
+    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+    "asset_pattern": "zhttp",
+    "description": "Zero-copy FTP/HTTP Server",
+    "last_update": "2026-12-26",
+    "version": "v1.8.0",
+    "category": "Networking & Servers",
+    "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
+    "payload_size": 19295856,
+    "source_asset": {
+      "release_id": 497851135,
+      "id": 943446421,
+      "name": "zftpd-ps5-zhttp-v1.8.0.elf",
+      "size": 19295856,
+      "updated_at": "2026-12-26T00:02:52Z",
+      "digest": "sha256:591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf"
+    }
+  },
+  {
     "name": "garlic-savemgr",
     "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk-src.elf",
@@ -87,29 +110,6 @@
       "updated_at": "2026-12-25T14:40:22Z",
       "digest": "sha256:befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
       "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf"
-    }
-  },
-  {
-    "name": "zftpd",
-    "filename": "zftpd_v1.7.3.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.7.3.elf",
-    "source": "https://github.com/seregonwar/zftpd/releases",
-    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
-    "asset_pattern": "zhttp",
-    "description": "Zero-copy FTP/HTTP Server",
-    "last_update": "2026-12-25",
-    "version": "v1.7.3",
-    "category": "Networking & Servers",
-    "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
-    "payload_size": 19295336,
-    "source_asset": {
-      "release_id": 497764129,
-      "id": 942972730,
-      "name": "zftpd-ps5-zhttp-v1.7.3.elf",
-      "size": 19295336,
-      "updated_at": "2026-12-25T21:59:09Z",
-      "digest": "sha256:11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf"
     }
   },
   {
