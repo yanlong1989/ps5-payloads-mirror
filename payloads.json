@@ -67,6 +67,29 @@
     }
   },
   {
+    "name": "ps5-dump-forge",
+    "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+    "description": "A toolkit for working with PS5 game dumps",
+    "category": "Games",
+    "asset_pattern": "^ps5-dump-forge-[^/]+-ps5\\.elf$",
+    "filename": "ps5-dump-forge_v0.7.3.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.3.elf",
+    "version": "v0.7.3",
+    "last_update": "2026-12-27",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
+    "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
+    "payload_size": 21925672,
+    "source_asset": {
+      "release_id": 499694772,
+      "id": 952937882,
+      "name": "ps5-dump-forge-0.7.3-ps5.elf",
+      "size": 21925672,
+      "updated_at": "2026-12-27T15:25:16Z",
+      "digest": "sha256:a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf"
+    }
+  },
+  {
     "name": "zftpd",
     "filename": "zftpd_v1.8.1.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.8.1.elf",
@@ -268,29 +291,6 @@
       "updated_at": "2026-12-24T19:27:56Z",
       "digest": "sha256:9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
       "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf"
-    }
-  },
-  {
-    "name": "ps5-dump-forge",
-    "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "description": "A toolkit for working with PS5 game dumps",
-    "category": "Games",
-    "asset_pattern": "^ps5-dump-forge-[^/]+-ps5\\.elf$",
-    "filename": "ps5-dump-forge_v0.7.2.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.2.elf",
-    "version": "v0.7.2",
-    "last_update": "2026-12-23",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
-    "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
-    "payload_size": 21647144,
-    "source_asset": {
-      "release_id": 494363452,
-      "id": 927206634,
-      "name": "ps5-dump-forge-0.7.2-ps5.elf",
-      "size": 21647144,
-      "updated_at": "2026-12-23T10:02:48Z",
-      "digest": "sha256:43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf"
     }
   },
   {
