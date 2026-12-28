@@ -45,6 +45,28 @@
     }
   },
   {
+    "name": "ps5upload",
+    "filename": "ps5upload_v14.0.14.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.14.elf",
+    "source": "https://github.com/phantomptr/ps5upload/releases",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
+    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+    "last_update": "2026-12-28",
+    "version": "v14.0.14",
+    "category": "Networking & Servers",
+    "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
+    "payload_size": 12920440,
+    "source_asset": {
+      "release_id": 500351926,
+      "id": 956231888,
+      "name": "ps5upload-14.0.14.elf",
+      "size": 12920440,
+      "updated_at": "2026-12-28T04:38:15Z",
+      "digest": "sha256:2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf"
+    }
+  },
+  {
     "name": "CheatRunner",
     "filename": "CheatRunner_v0.18.2.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.2.elf",
@@ -64,28 +86,6 @@
       "updated_at": "2026-12-27T02:07:26Z",
       "digest": "sha256:48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf"
-    }
-  },
-  {
-    "name": "ps5upload",
-    "filename": "ps5upload_v14.0.13.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.13.elf",
-    "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-14.0.13.elf",
-    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-27",
-    "version": "v14.0.13",
-    "category": "Networking & Servers",
-    "checksum": "734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e",
-    "payload_size": 12735376,
-    "source_asset": {
-      "release_id": 500117580,
-      "id": 955173669,
-      "name": "ps5upload-14.0.13.elf",
-      "size": 12735376,
-      "updated_at": "2026-12-28T00:09:36Z",
-      "digest": "sha256:734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-14.0.13.elf"
     }
   },
   {
