@@ -23,6 +23,28 @@
     }
   },
   {
+    "name": "ps5-linux-loader",
+    "filename": "ps5-linux-loader_v2.6.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-linux-loader_v2.6.elf",
+    "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
+    "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
+    "description": "Linux payload implementing HV exploits to run a custom bootloader",
+    "last_update": "2026-12-28",
+    "version": "v2.6",
+    "category": "Loaders",
+    "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
+    "payload_size": 340360,
+    "source_asset": {
+      "release_id": 500325198,
+      "id": 956060878,
+      "name": "ps5-linux-loader.elf",
+      "size": 340360,
+      "updated_at": "2026-12-28T03:55:07Z",
+      "digest": "sha256:914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
+      "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf"
+    }
+  },
+  {
     "name": "CheatRunner",
     "filename": "CheatRunner_v0.18.2.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.2.elf",
@@ -787,28 +809,6 @@
       "updated_at": "2026-09-23T23:29:37Z",
       "digest": "sha256:ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf"
-    }
-  },
-  {
-    "name": "ps5-linux-loader",
-    "filename": "ps5-linux-loader_v2.5.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-linux-loader_v2.5.elf",
-    "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
-    "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
-    "description": "Linux payload implementing HV exploits to run a custom bootloader",
-    "last_update": "2026-09-05",
-    "version": "v2.5",
-    "category": "Loaders",
-    "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
-    "payload_size": 180528,
-    "source_asset": {
-      "release_id": 383186975,
-      "id": 545702621,
-      "name": "ps5-linux-loader.elf",
-      "size": 180528,
-      "updated_at": "2026-09-05T10:38:58Z",
-      "digest": "sha256:9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
-      "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf"
     }
   },
   {
