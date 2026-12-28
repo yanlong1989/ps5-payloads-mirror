@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **garlic-savemgr** | `v2.0.11` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-28` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.11.elf) |
+| **garlic-savemgr** | `v2.0.12` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-28` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.12.elf) |
 | **CheatRunner** | `v0.18.2` | Web-based game cheat trainer | `2026-12-27` | [Source](https://github.com/notmaj0r/CheatRunner/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.2.elf) |
 | **ps5upload** | `v14.0.13` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-27` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.13.elf) |
 | **kraken-mount** | `v0.6.4` | Mounts PS5 game dumps from PKG, folders, and compressed images. | `2026-12-27` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.4.elf) |
