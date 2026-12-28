@@ -1,5 +1,28 @@
 [
   {
+    "name": "garlic-savemgr",
+    "filename": "garlic-savemgr_v2.0.11.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.11.elf",
+    "source": "https://github.com/earthonion/garlic-savemgr/releases",
+    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.11/garlic-savemgr.elf",
+    "asset_pattern": "^garlic-savemgr\\.elf$",
+    "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+    "last_update": "2026-12-28",
+    "version": "v2.0.11",
+    "category": "Files & Saves",
+    "checksum": "5501dd888bb2d8ee2041b63f45f9bda1f1352d4d621102387caf4506f04f0aed",
+    "payload_size": 2413192,
+    "source_asset": {
+      "release_id": 500194235,
+      "id": 955395583,
+      "name": "garlic-savemgr.elf",
+      "size": 2413192,
+      "updated_at": "2026-12-28T01:05:34Z",
+      "digest": "sha256:5501dd888bb2d8ee2041b63f45f9bda1f1352d4d621102387caf4506f04f0aed",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.11/garlic-savemgr.elf"
+    }
+  },
+  {
     "name": "CheatRunner",
     "filename": "CheatRunner_v0.18.2.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.2.elf",
@@ -23,24 +46,24 @@
   },
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v14.0.12.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.12.elf",
+    "filename": "ps5upload_v14.0.13.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.13.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-14.0.13.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-27",
-    "version": "v14.0.12",
+    "version": "v14.0.13",
     "category": "Networking & Servers",
-    "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
-    "payload_size": 12709416,
+    "checksum": "734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e",
+    "payload_size": 12735376,
     "source_asset": {
-      "release_id": 499812081,
-      "id": 953520434,
-      "name": "ps5upload-14.0.12.elf",
-      "size": 12709416,
-      "updated_at": "2026-12-27T17:32:02Z",
-      "digest": "sha256:34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf"
+      "release_id": 500117580,
+      "id": 955173669,
+      "name": "ps5upload-14.0.13.elf",
+      "size": 12735376,
+      "updated_at": "2026-12-28T00:09:36Z",
+      "digest": "sha256:734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-14.0.13.elf"
     }
   },
   {
@@ -269,29 +292,6 @@
       "updated_at": "2026-12-26T22:23:00Z",
       "digest": "sha256:6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf"
-    }
-  },
-  {
-    "name": "garlic-savemgr",
-    "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk-src.elf",
-    "source": "https://github.com/earthonion/garlic-savemgr/releases",
-    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
-    "asset_pattern": "^garlic-savemgr\\.elf$",
-    "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-    "last_update": "2026-12-25",
-    "version": "v2.0.8-sdk-src",
-    "category": "Files & Saves",
-    "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
-    "payload_size": 1885080,
-    "source_asset": {
-      "release_id": 496846784,
-      "id": 938054249,
-      "name": "garlic-savemgr.elf",
-      "size": 1885080,
-      "updated_at": "2026-12-25T02:31:58Z",
-      "digest": "sha256:40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf"
     }
   },
   {
