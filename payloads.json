@@ -23,24 +23,24 @@
   },
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v14.0.15.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.15.elf",
+    "filename": "ps5upload_v14.0.17.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.17.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/ps5upload-14.0.17.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-29",
-    "version": "v14.0.15",
+    "version": "v14.0.17",
     "category": "Networking & Servers",
-    "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
-    "payload_size": 12921552,
+    "checksum": "820fba26c23a44b8e7983f9f82b63ea180c23d7c75f8d80ed0b37a2203034efd",
+    "payload_size": 12921400,
     "source_asset": {
-      "release_id": 501855970,
-      "id": 962883586,
-      "name": "ps5upload-14.0.15.elf",
-      "size": 12921552,
-      "updated_at": "2026-12-29T04:53:05Z",
-      "digest": "sha256:2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf"
+      "release_id": 502944805,
+      "id": 967164867,
+      "name": "ps5upload-14.0.17.elf",
+      "size": 12921400,
+      "updated_at": "2026-12-29T19:56:09Z",
+      "digest": "sha256:820fba26c23a44b8e7983f9f82b63ea180c23d7c75f8d80ed0b37a2203034efd",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/ps5upload-14.0.17.elf"
     }
   },
   {
@@ -86,6 +86,29 @@
       "updated_at": "2026-12-29T14:22:35Z",
       "digest": "sha256:c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf"
+    }
+  },
+  {
+    "name": "NeoEnabler",
+    "source": "https://github.com/gasb07/NeoEnabler/releases",
+    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+    "category": "Games",
+    "asset_pattern": "^neo-manager\\.elf$",
+    "filename": "NeoEnabler_v0.9.0.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf",
+    "version": "v0.9.0",
+    "last_update": "2026-12-29",
+    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+    "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+    "payload_size": 325448,
+    "source_asset": {
+      "release_id": 502942219,
+      "id": 967154222,
+      "name": "neo-manager.elf",
+      "size": 325448,
+      "updated_at": "2026-12-29T19:53:42Z",
+      "digest": "sha256:08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf"
     }
   },
   {
@@ -265,29 +288,6 @@
       "updated_at": "2026-12-27T16:12:47Z",
       "digest": "sha256:a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1",
       "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf"
-    }
-  },
-  {
-    "name": "NeoEnabler",
-    "source": "https://github.com/gasb07/NeoEnabler/releases",
-    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-    "category": "Games",
-    "asset_pattern": "^neo-manager\\.elf$",
-    "filename": "NeoEnabler_v0.8.1.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.8.1.elf",
-    "version": "v0.8.1",
-    "last_update": "2026-12-27",
-    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
-    "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
-    "payload_size": 324928,
-    "source_asset": {
-      "release_id": 499837269,
-      "id": 953609689,
-      "name": "neo-manager.elf",
-      "size": 324928,
-      "updated_at": "2026-12-27T17:52:13Z",
-      "digest": "sha256:51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf"
     }
   },
   {
