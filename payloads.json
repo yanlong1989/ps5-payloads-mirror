@@ -66,6 +66,29 @@
     }
   },
   {
+    "name": "ps5-date-time-sync",
+    "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
+    "description": "Automatically restores the system date and time using public NTP servers",
+    "category": "Utilities & Tools",
+    "asset_pattern": "^ps5-date-time-sync\\.elf$",
+    "filename": "ps5-date-time-sync_v1.1.0.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-date-time-sync_v1.1.0.elf",
+    "version": "v1.1.0",
+    "last_update": "2026-12-29",
+    "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
+    "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
+    "payload_size": 131576,
+    "source_asset": {
+      "release_id": 502502850,
+      "id": 965531362,
+      "name": "ps5-date-time-sync.elf",
+      "size": 131576,
+      "updated_at": "2026-12-29T14:22:35Z",
+      "digest": "sha256:c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
+      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf"
+    }
+  },
+  {
     "name": "garlic-savemgr",
     "filename": "garlic-savemgr_v2.0.12.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.12.elf",
@@ -809,29 +832,6 @@
       "updated_at": "2026-09-23T23:29:37Z",
       "digest": "sha256:ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf"
-    }
-  },
-  {
-    "name": "ps5-date-time-sync",
-    "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
-    "description": "Automatically restores the system date and time using public NTP servers",
-    "category": "Utilities & Tools",
-    "asset_pattern": "^ps5-date-time-sync\\.elf$",
-    "filename": "ps5-date-time-sync_v1.0.0.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-date-time-sync_v1.0.0.elf",
-    "version": "v1.0.0",
-    "last_update": "2026-08-24",
-    "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
-    "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
-    "payload_size": 130240,
-    "source_asset": {
-      "release_id": 375774365,
-      "id": 527741587,
-      "name": "ps5-date-time-sync.elf",
-      "size": 130240,
-      "updated_at": "2026-08-24T14:44:15Z",
-      "digest": "sha256:91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
-      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf"
     }
   },
   {
