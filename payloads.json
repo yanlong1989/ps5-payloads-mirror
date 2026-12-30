@@ -113,6 +113,52 @@
     }
   },
   {
+    "name": "NeoEnabler",
+    "source": "https://github.com/gasb07/NeoEnabler/releases",
+    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+    "category": "Games",
+    "asset_pattern": "^neo-manager\\.elf$",
+    "filename": "NeoEnabler_v0.9.1.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.1.elf",
+    "version": "v0.9.1",
+    "last_update": "2026-12-30",
+    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
+    "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+    "payload_size": 359208,
+    "source_asset": {
+      "release_id": 504539115,
+      "id": 974172955,
+      "name": "neo-manager.elf",
+      "size": 359208,
+      "updated_at": "2026-12-30T21:27:08Z",
+      "digest": "sha256:aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf"
+    }
+  },
+  {
+    "name": "ps5-disk-space-analyzer",
+    "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+    "description": "Storage usage by folder, game and file; delete, move, export report",
+    "category": "Files & Saves",
+    "asset_pattern": "^disk-space-analyzer-[^/]+\\.elf$",
+    "filename": "ps5-disk-space-analyzer_v1.7.0.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.7.0.elf",
+    "version": "v1.7.0",
+    "last_update": "2026-12-30",
+    "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.7.0/disk-space-analyzer-v1.7.0.elf",
+    "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
+    "payload_size": 11890384,
+    "source_asset": {
+      "release_id": 504527301,
+      "id": 974116748,
+      "name": "disk-space-analyzer-v1.7.0.elf",
+      "size": 11890384,
+      "updated_at": "2026-12-30T21:14:46Z",
+      "digest": "sha256:fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.7.0/disk-space-analyzer-v1.7.0.elf"
+    }
+  },
+  {
     "name": "WebKit-Autoloader-Installer",
     "filename": "WebKit-Autoloader-Installer_v0.9.1.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.9.1.elf",
@@ -177,29 +223,6 @@
       "updated_at": "2026-12-29T14:22:35Z",
       "digest": "sha256:c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf"
-    }
-  },
-  {
-    "name": "NeoEnabler",
-    "source": "https://github.com/gasb07/NeoEnabler/releases",
-    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-    "category": "Games",
-    "asset_pattern": "^neo-manager\\.elf$",
-    "filename": "NeoEnabler_v0.9.0.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf",
-    "version": "v0.9.0",
-    "last_update": "2026-12-29",
-    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
-    "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
-    "payload_size": 325448,
-    "source_asset": {
-      "release_id": 502942219,
-      "id": 967154222,
-      "name": "neo-manager.elf",
-      "size": 325448,
-      "updated_at": "2026-12-29T19:53:42Z",
-      "digest": "sha256:08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf"
     }
   },
   {
@@ -605,29 +628,6 @@
       "updated_at": "2026-12-08T07:05:20Z",
       "digest": "sha256:9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
       "url": "https://github.com/illusionyy/ps-patch-system/releases/download/48007192576/patch-bundle-loader-prospero.elf"
-    }
-  },
-  {
-    "name": "ps5-disk-space-analyzer",
-    "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-    "description": "Storage usage by folder, game and file; delete, move, export report",
-    "category": "Files & Saves",
-    "asset_pattern": "^disk-space-analyzer-[^/]+\\.elf$",
-    "filename": "ps5-disk-space-analyzer_v1.6.2.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf",
-    "version": "v1.6.2",
-    "last_update": "2026-12-04",
-    "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
-    "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
-    "payload_size": 11694896,
-    "source_asset": {
-      "release_id": 468576573,
-      "id": 829963073,
-      "name": "disk-space-analyzer-v1.6.2.elf",
-      "size": 11694896,
-      "updated_at": "2026-12-04T01:44:32Z",
-      "digest": "sha256:06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf"
     }
   },
   {
