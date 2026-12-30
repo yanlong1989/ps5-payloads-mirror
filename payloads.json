@@ -68,25 +68,25 @@
   },
   {
     "name": "garlic-savemgr",
-    "filename": "garlic-savemgr_v2.0.13.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.13.elf",
+    "filename": "garlic-savemgr_v2.0.15.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.15.elf",
     "source": "https://github.com/earthonion/garlic-savemgr/releases",
-    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.13/garlic-savemgr.elf",
+    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
     "asset_pattern": "^garlic-savemgr\\.elf$",
     "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
     "last_update": "2026-12-30",
-    "version": "v2.0.13",
+    "version": "v2.0.15",
     "category": "Files & Saves",
-    "checksum": "682c46328d98f1965b4af3ea5f4965e397de4ebc986dbb85fe6cc08492d19ac0",
-    "payload_size": 2543944,
+    "checksum": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01",
+    "payload_size": 2565288,
     "source_asset": {
-      "release_id": 504139644,
-      "id": 972515018,
+      "release_id": 504270557,
+      "id": 973047586,
       "name": "garlic-savemgr.elf",
-      "size": 2543944,
-      "updated_at": "2026-12-30T15:39:17Z",
-      "digest": "sha256:682c46328d98f1965b4af3ea5f4965e397de4ebc986dbb85fe6cc08492d19ac0",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.13/garlic-savemgr.elf"
+      "size": 2565288,
+      "updated_at": "2026-12-30T17:26:34Z",
+      "digest": "sha256:a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf"
     }
   },
   {
