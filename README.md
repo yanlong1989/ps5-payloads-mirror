@@ -43,6 +43,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 | --- | --- | --- | --- | --- | --- |
 | **ps5upload** | `v14.0.21` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-31` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.21.elf) |
 | **PSWloader** | `v1.4.4` | Boots a custom UEFI to run Windows 11 natively on PS5 | `2026-12-31` | [Source](https://github.com/mr-Native/PSWloader/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.4.elf) |
+| **etaHEN** | `3.0B` | AIO HEN payload | `2026-12-31` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_3.0B.elf) |
 | **zftpd** | `v1.9.0` | Zero-copy FTP/HTTP Server | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.9.0.elf) |
 | **ps5-web-file-manager** | `v1.19` | A file manager for PS5 with a web UI | `2026-12-30` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.19.elf) |
 | **garlic-savemgr** | `v2.0.16` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-30` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.16.elf) |
@@ -84,7 +85,6 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 | **kstuff-lite-drakmor** | `1.2-dr-test2` | Drakmor's kstuff-lite variant (includes test builds) | `2026-06-11` | [Source](https://github.com/drakmor/kstuff-lite/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-lite-drakmor_1.2-dr-test2.elf) |
 | **Lapy-JB-Daemon** | `v1.2` | Standalone homebrew jailbreak daemon for PS5. Mimics etaHEN's jailbreak-on-demand API. | `2026-06-01` | [Source](https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf) |
 | **BackPork** | `0.1` | Lets you sideload system libraries into PS5 games | `2026-04-30` | [Source](https://github.com/BestPig/BackPork/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/BackPork_0.1.elf) |
-| **etaHEN** | `2.5B` | AIO HEN payload | `2025-12-25` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin) |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions
