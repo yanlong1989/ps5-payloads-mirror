@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v14.0.20` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-30` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.20.elf) |
+| **ps5upload** | `v14.0.21` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-31` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.21.elf) |
 | **zftpd** | `v1.9.0` | Zero-copy FTP/HTTP Server | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.9.0.elf) |
 | **ps5-web-file-manager** | `v1.19` | A file manager for PS5 with a web UI | `2026-12-30` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.19.elf) |
 | **garlic-savemgr** | `v2.0.16` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-30` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.16.elf) |
