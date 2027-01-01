@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **garlic-savemgr** | `v2.0.19` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2027-01-01` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.19.elf) |
+| **garlic-savemgr** | `v2.0.20` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2027-01-01` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.20.elf) |
 | **ps5upload** | `v14.0.23` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2027-01-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.23.elf) |
 | **PSWloader** | `v1.4.4` | Boots a custom UEFI to run Windows 11 natively on PS5 | `2026-12-31` | [Source](https://github.com/mr-Native/PSWloader/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.4.elf) |
 | **etaHEN** | `3.0B` | AIO HEN payload | `2026-12-31` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_3.0B_30494fec48ce.elf) |
