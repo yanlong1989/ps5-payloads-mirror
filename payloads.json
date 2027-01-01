@@ -68,6 +68,29 @@
     }
   },
   {
+    "name": "ps5-dump-forge",
+    "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+    "description": "A toolkit for working with PS5 game dumps",
+    "category": "Games",
+    "asset_pattern": "^ps5-dump-forge-[^/]+-ps5\\.elf$",
+    "filename": "ps5-dump-forge_v0.7.4.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.4.elf",
+    "version": "v0.7.4",
+    "last_update": "2027-01-01",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf",
+    "checksum": "fd1e790fe693349f082da0985e7df93c4ab446002007ecebde8cc577967cfc88",
+    "payload_size": 22073128,
+    "source_asset": {
+      "release_id": 506550133,
+      "id": 984142829,
+      "name": "ps5-dump-forge-0.7.4-ps5.elf",
+      "size": 22073128,
+      "updated_at": "2027-01-01T14:23:30Z",
+      "digest": "sha256:fd1e790fe693349f082da0985e7df93c4ab446002007ecebde8cc577967cfc88",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf"
+    }
+  },
+  {
     "name": "PSWloader",
     "source": "https://github.com/mr-Native/PSWloader/releases",
     "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
@@ -379,29 +402,6 @@
       "updated_at": "2026-12-27T02:07:26Z",
       "digest": "sha256:48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf"
-    }
-  },
-  {
-    "name": "ps5-dump-forge",
-    "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "description": "A toolkit for working with PS5 game dumps",
-    "category": "Games",
-    "asset_pattern": "^ps5-dump-forge-[^/]+-ps5\\.elf$",
-    "filename": "ps5-dump-forge_v0.7.3.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.3.elf",
-    "version": "v0.7.3",
-    "last_update": "2026-12-27",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
-    "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
-    "payload_size": 21925672,
-    "source_asset": {
-      "release_id": 499694772,
-      "id": 952937882,
-      "name": "ps5-dump-forge-0.7.3-ps5.elf",
-      "size": 21925672,
-      "updated_at": "2026-12-27T15:25:16Z",
-      "digest": "sha256:a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf"
     }
   },
   {
