@@ -46,6 +46,28 @@
     }
   },
   {
+    "name": "ps5-app-dumper",
+    "filename": "ps5-app-dumper_v2.10.8.elf",
+    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-app-dumper_v2.10.8.elf",
+    "source": "https://github.com/EchoStretch/ps5-app-dumper/releases",
+    "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf",
+    "description": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device.",
+    "last_update": "2027-01-02",
+    "version": "v2.10.8",
+    "category": "Games",
+    "checksum": "4bd650cdce98e68ec16cd717513144574ce3d5a497269b0fbbcb6eb8629195e0",
+    "payload_size": 11362592,
+    "source_asset": {
+      "release_id": 507803891,
+      "id": 990614206,
+      "name": "ps5-app-dumper_v2.10.8.elf",
+      "size": 11362592,
+      "updated_at": "2027-01-02T16:12:16Z",
+      "digest": "sha256:4bd650cdce98e68ec16cd717513144574ce3d5a497269b0fbbcb6eb8629195e0",
+      "url": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf"
+    }
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v14.0.26.elf",
     "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.26.elf",
@@ -810,28 +832,6 @@
       "updated_at": "2026-10-23T10:00:14Z",
       "digest": "sha256:4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "url": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf"
-    }
-  },
-  {
-    "name": "ps5-app-dumper",
-    "filename": "ps5-app-dumper_v2.10.elf",
-    "url": "https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-app-dumper_v2.10.elf",
-    "source": "https://github.com/EchoStretch/ps5-app-dumper/releases",
-    "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
-    "description": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device.",
-    "last_update": "2026-10-03",
-    "version": "v2.10",
-    "category": "Games",
-    "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
-    "payload_size": 1410752,
-    "source_asset": {
-      "release_id": 402254310,
-      "id": 606846988,
-      "name": "ps5-app-dumper_v2.10.elf",
-      "size": 1410752,
-      "updated_at": "2026-10-03T01:10:12Z",
-      "digest": "sha256:c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
-      "url": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf"
     }
   },
   {
