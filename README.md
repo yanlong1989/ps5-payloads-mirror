@@ -41,7 +41,7 @@ python add_payload.py --source https://github.com/OWNER/REPO --name NAME --asset
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **garlic-savemgr** | `v2.0.23` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2027-01-01` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.23.elf) |
+| **garlic-savemgr** | `v2.0.24` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2027-01-02` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.24.elf) |
 | **ps5upload** | `v14.0.26` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2027-01-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.26.elf) |
 | **NeoEnabler** | `v0.9.2` | Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions | `2027-01-01` | [Source](https://github.com/gasb07/NeoEnabler/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.2.elf) |
 | **ps5-dump-forge** | `v0.7.4` | A toolkit for working with PS5 game dumps | `2027-01-01` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/yanlong1989/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.4.elf) |
